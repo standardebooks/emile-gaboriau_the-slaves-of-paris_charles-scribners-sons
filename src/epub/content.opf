@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<package xmlns="http://www.idpf.org/2007/opf" dir="ltr" prefix="se: https://standardebooks.org/vocab/1.0 rdf: http://www.w3.org/1999/02/22-rdf-syntax-ns#" unique-identifier="uid" version="3.0" xml:lang="en-US">
+<package xmlns="http://www.idpf.org/2007/opf" dir="ltr" prefix="rdf: http://www.w3.org/1999/02/22-rdf-syntax-ns#" unique-identifier="uid" version="3.0" xml:lang="en-US">
 	<metadata xmlns:dc="http://purl.org/dc/elements/1.1/">
 		<dc:identifier id="uid">https://standardebooks.org/ebooks/emile-gaboriau/the-slaves-of-paris/charles-scribners-sons</dc:identifier>
 		<dc:date>2019-08-07T22:42:16Z</dc:date>
@@ -41,11 +41,11 @@
 		<meta id="collection-1" property="belongs-to-collection">Monsieur Lecoq</meta>
 		<meta property="collection-type" refines="#collection-1">series</meta>
 		<meta property="group-position" refines="#collection-1">4</meta>
-		<dc:description id="description">A group of blackmailers play a long game on several families.</dc:description>
-		<meta id="long-description" property="se:long-description" refines="#description">
+		<dc:abstract>A group of blackmailers play a long game on several families.</dc:abstract>
+		<dc:description>
 			&lt;p&gt;In this, &lt;a href="https://standardebooks.org/ebooks/emile-gaboriau"&gt;Gaboriau’s&lt;/a&gt; penultimate &lt;a href="https://standardebooks.org/collections/monsieur-lecoq"&gt;Lecoq&lt;/a&gt; novel, Lecoq doesn’t make an appearance until the last few chapters of the book. In fact, the protagonists’ identity remains unclear until almost halfway through. They’re not missed, though, because the antagonists are a group of blackmailers of exhaustive ingenuity and knowledge, and piecing together the game they’re playing with several noblemen and women occupies all of one’s faculties for most of the book.&lt;/p&gt;
 			&lt;p&gt;Young love, old love, forbidden love, lost love, along with a couple of missing individuals: what is the blackmailers’ endgame? Will Lecoq be able to figure it out in time? Called “French sensational” in its day, Lecoq’s last case is still sensational today.&lt;/p&gt;
-		</meta>
+		</dc:description>
 		<dc:language>en-GB</dc:language>
 		<!-- TRANSCRIPTIONS -->
 		<!-- Volume 1, Caught in the Net -->
