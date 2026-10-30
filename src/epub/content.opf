@@ -64,7 +64,7 @@
 		<link href="https://github.com/standardebooks/emile-gaboriau_the-slaves-of-paris_charles-scribners-sons" refines="#vcs-repository" rel="schema:codeRepository"/>
 		<dc:creator id="author">Émile Gaboriau</dc:creator>
 		<meta property="file-as" refines="#author">Gaboriau, Émile</meta>
-		<link href="https://en.wikipedia.org/wiki/Émile_Gaboriau" refines="#author" rel="schema:sameAs"/>
+		<link href="https://en.wikipedia.org/wiki/%C3%89mile_Gaboriau" refines="#author" rel="schema:sameAs"/>
 		<link href="https://id.loc.gov/authorities/names/no98072052.html" refines="#author" rel="schema:sameAs"/>
 		<meta property="role" refines="#author" scheme="marc:relators">aut</meta>
 		<dc:contributor id="translator">Charles Scribner’s Sons</dc:contributor>
@@ -86,6 +86,7 @@
 		<dc:contributor id="transcriber-3">David Widger</dc:contributor>
 		<meta property="file-as" refines="#transcriber-3">Widger, David</meta>
 		<link href="https://id.loc.gov/authorities/names/no2011017869.html" refines="#transcriber-3" rel="schema:sameAs"/>
+		<link href="https://www.gutenberg.net.au/widger/home.html" refines="#transcriber-3" rel="schema:url"/>
 		<meta property="role" refines="#transcriber-3" scheme="marc:relators">trc</meta>
 		<dc:contributor id="transcriber-4">Emma Dudding</dc:contributor>
 		<meta property="file-as" refines="#transcriber-4">Dudding, Emma</meta>
